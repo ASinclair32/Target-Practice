@@ -24,13 +24,7 @@ public class Target : MonoBehaviour
     {
         if (collision.tag == "Bullet")
         {
-
-
-
-
-
             Destroy(collision.gameObject);
-
         }
     }
 }
