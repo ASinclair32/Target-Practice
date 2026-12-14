@@ -74,6 +74,8 @@ public class GameManager : MonoBehaviour
         if (endGameTimerCurrent <= 0)
         {
             SceneManager.LoadScene(0);
+            Debug.Log("Final Score is " + score);
+            
         }
 
         //updating the current value of the score text

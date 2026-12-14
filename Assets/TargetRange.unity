@@ -323,7 +323,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 679584662}
-  - component: {fileID: 679584663}
   m_Layer: 0
   m_Name: TargetSpawner
   m_TagString: Untagged
@@ -340,31 +339,12 @@ Transform:
   m_GameObject: {fileID: 679584660}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.02, y: 4.83, z: 0.029293325}
+  m_LocalPosition: {x: -0.02, y: 2.92, z: 0.029293325}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &679584663
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 679584660}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 545ba89d68768f44180d1a6e5e3121f8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  TargetPrefabs:
-  - {fileID: 411496235350152462, guid: 91a03944d36de6942803c64de44abfa4, type: 3}
-  - {fileID: 411496235350152462, guid: 0be3fc338d8eb014592b7fff3bb0f10d, type: 3}
-  - {fileID: 411496235350152462, guid: d18706db124bf704ebc643ec99f6c3cc, type: 3}
-  - {fileID: 411496235350152462, guid: 91c9d1e3b9963c0429fe7209de6a60c5, type: 3}
-  - {fileID: 411496235350152462, guid: 42a9123fef6552b46b363fd8f7774c61, type: 3}
-  - {fileID: 411496235350152462, guid: 364f834ebc4061c409fd2276571b9799, type: 3}
 --- !u!1 &1658177698
 GameObject:
   m_ObjectHideFlags: 0
@@ -627,10 +607,16 @@ MonoBehaviour:
   score: 0
   endGameTimerMax: 60
   endGameTimerCurrent: 0
-  TargetTimerMax: 5
+  TargetTimerMax: 2
   TargetTimerMin: 2
   TargetTimerCurrent: 0
-  theTargets: []
+  theTargets:
+  - {fileID: 411496235350152462, guid: 91a03944d36de6942803c64de44abfa4, type: 3}
+  - {fileID: 411496235350152462, guid: 0be3fc338d8eb014592b7fff3bb0f10d, type: 3}
+  - {fileID: 411496235350152462, guid: d18706db124bf704ebc643ec99f6c3cc, type: 3}
+  - {fileID: 411496235350152462, guid: 91c9d1e3b9963c0429fe7209de6a60c5, type: 3}
+  - {fileID: 411496235350152462, guid: 42a9123fef6552b46b363fd8f7774c61, type: 3}
+  - {fileID: 411496235350152462, guid: 364f834ebc4061c409fd2276571b9799, type: 3}
   scoreText: {fileID: 1658177700}
   timerText: {fileID: 2050502311}
 --- !u!1 &2001089962
@@ -846,7 +832,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -105, y: -29}
+  m_AnchoredPosition: {x: -121, y: -29}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2050502311
@@ -869,7 +855,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Time Remaining:'
+  m_text: 'Time Remaining: '
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -934,7 +920,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: -141.71146, y: 0, z: 0, w: 0}
+  m_margin: {x: -141.71146, y: 0, z: -12.312187, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
