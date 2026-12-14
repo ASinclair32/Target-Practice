@@ -257,6 +257,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   TargetPrefabs:
   - {fileID: 411496235350152462, guid: 91a03944d36de6942803c64de44abfa4, type: 3}
+  - {fileID: 411496235350152462, guid: 0be3fc338d8eb014592b7fff3bb0f10d, type: 3}
+  - {fileID: 411496235350152462, guid: d18706db124bf704ebc643ec99f6c3cc, type: 3}
+  - {fileID: 411496235350152462, guid: 91c9d1e3b9963c0429fe7209de6a60c5, type: 3}
+  - {fileID: 411496235350152462, guid: 42a9123fef6552b46b363fd8f7774c61, type: 3}
+  - {fileID: 411496235350152462, guid: 364f834ebc4061c409fd2276571b9799, type: 3}
 --- !u!1 &1912972197
 GameObject:
   m_ObjectHideFlags: 0

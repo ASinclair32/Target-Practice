@@ -14,4 +14,17 @@ public class Bullet : MonoBehaviour
     {
         transform.Translate(Vector3.up * Time.deltaTime * speed);
     }
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.tag == "Target")
+        {
+            Debug.Log("I have hit a Target");
+
+           
+
+            
+            Destroy(collision.gameObject);
+            
+        }
+    }
 }
