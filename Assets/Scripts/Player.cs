@@ -3,8 +3,6 @@ using UnityEngine;
 public class Player : MonoBehaviour
 
 {
-    //This is the variable for how fast the basket moves
-    public float moveSpeed = 5f;
 
     //Variable for holding the rigidbody
     private Rigidbody2D rb;
@@ -21,27 +19,29 @@ public class Player : MonoBehaviour
         //gets the GameManager scriptfrom the first object in heiracrhcy with the gamecontroller tag
         gameManager = GameObject.FindGameObjectWithTag("GameManager").GetComponent<GameManager>();
     }
-
-    // Update is called once per frame
+    public float horizontalInput;
+    public float speed = 10.0f;
+    public float xRange = 10;
+    public GameObject BulletPrefab;
     void Update()
     {
-        float moveInput = 0f;
-
-        if (Input.GetKey(KeyCode.A))
+        // Keep the player in bounds
+        if (transform.position.x < -xRange)
         {
-            moveInput = -1f;
+            transform.position = new Vector3(-xRange, transform.position.y, transform.position.z);
         }
-        else if (Input.GetKey(KeyCode.D))
+        if (transform.position.x > xRange)
         {
-            moveInput = 1f;
+            transform.position = new Vector3(xRange, transform.position.y, transform.position.z);
+        }
+        if (Input.GetKeyDown(KeyCode.Space))
+        {
+            // Launch a projectile from the player
+            Instantiate(BulletPrefab, transform.position, BulletPrefab.transform.rotation);
         }
 
-
-
-        Vector2 newVelocity = new Vector2(moveInput * moveSpeed, rb.linearVelocity.y);
-
-
-
-        rb.linearVelocity = newVelocity;
+        horizontalInput = Input.GetAxis("Horizontal");
+        transform.Translate(Vector3.right * horizontalInput * Time.deltaTime * speed);
     }
 }
+
