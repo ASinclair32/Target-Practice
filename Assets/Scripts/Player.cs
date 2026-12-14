@@ -29,6 +29,10 @@ public class Player : MonoBehaviour
     public float shootVolume = 0.5f;
     void Update()
     {
+        if (Time.timeScale == 0f)
+        {
+            return;
+        }
         // Keep the player in bounds
         if (transform.position.x < -xRange)
         {

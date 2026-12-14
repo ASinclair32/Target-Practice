@@ -194,4 +194,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   popSound: {fileID: 8300000, guid: b80e72b5317d37f42817b0c9d55db162, type: 3}
-  volume: 1
+  volume: 0.8

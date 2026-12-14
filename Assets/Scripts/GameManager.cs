@@ -8,6 +8,8 @@ using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
 {
+    public GameObject gameOverPanel;
+    public TMP_Text finalScoreText;
     //The score for the current session
     public int score = 0;
     //The max time the game can play
@@ -33,9 +35,12 @@ public class GameManager : MonoBehaviour
     //The text holders for the score and timer
     public TextMeshProUGUI scoreText;
     public TextMeshProUGUI timerText;
+    public TextMeshProUGUI finalscoreText;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        Time.timeScale = 1f;
+        gameOverPanel.SetActive(false);
         //calculate the min and max X bounds using the camera
         //These values represent the bottome left and bottom right of the screen
         Vector3 leftBound = Camera.main.ViewportToWorldPoint(new Vector3(0, 0, 0));
@@ -73,9 +78,13 @@ public class GameManager : MonoBehaviour
 
         if (endGameTimerCurrent <= 0)
         {
-            SceneManager.LoadScene(0);
-            Debug.Log("Final Score is " + score);
             
+            
+            gameOverPanel.SetActive(true);
+            finalScoreText.text = "Score: " + score;
+            // Pause the game
+            Time.timeScale = 0f;
+
         }
 
         //updating the current value of the score text
