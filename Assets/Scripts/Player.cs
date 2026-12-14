@@ -23,6 +23,10 @@ public class Player : MonoBehaviour
     public float speed = 10.0f;
     public float xRange = 10;
     public GameObject BulletPrefab;
+    public AudioClip shootSound;
+
+    [Range(0f, 1f)]
+    public float shootVolume = 0.5f;
     void Update()
     {
         // Keep the player in bounds
@@ -38,6 +42,7 @@ public class Player : MonoBehaviour
         {
             // Launch a projectile from the player
             Instantiate(BulletPrefab, transform.position, BulletPrefab.transform.rotation);
+            AudioSource.PlayClipAtPoint(shootSound, Camera.main.transform.position, shootVolume);
         }
 
         horizontalInput = Input.GetAxis("Horizontal");
