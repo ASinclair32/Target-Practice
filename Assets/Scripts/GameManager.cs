@@ -30,6 +30,8 @@ public class GameManager : MonoBehaviour
     private float minX, maxX;
 
     //Position to spawn on y-axis for targets
+
+    [SerializeField]
     private float spawnY;
 
     //The text holders for the score and timer
@@ -54,7 +56,7 @@ public class GameManager : MonoBehaviour
         maxX = rightBound.x;
 
         //Assign our Y spawn point
-        spawnY = topBound.y;
+        //spawnY = topBound.y;
 
         //sets our TargetTimer to minimun possible spawn time to start
         TargetTimerCurrent = TargetTimerMax;

@@ -1185,6 +1185,7 @@ MonoBehaviour:
   - {fileID: 411496235350152462, guid: 91c9d1e3b9963c0429fe7209de6a60c5, type: 3}
   - {fileID: 411496235350152462, guid: 42a9123fef6552b46b363fd8f7774c61, type: 3}
   - {fileID: 411496235350152462, guid: 364f834ebc4061c409fd2276571b9799, type: 3}
+  spawnY: 4.15
   scoreText: {fileID: 1658177700}
   timerText: {fileID: 2050502311}
   finalscoreText: {fileID: 678783410}
